@@ -19,3 +19,6 @@ ehthumbs.db
 [Dd]esktop.ini
 *.tmp
 *.log
+
+# Wrangler local cache (never commit)
+.wrangler/
