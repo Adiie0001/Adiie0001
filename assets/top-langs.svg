@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="165" viewBox="0 0 340 165" role="img" aria-label="Most Used Languages">
+  <defs>
+    <clipPath id="progress-clip">
+      <rect x="24" y="52" width="292" height="9" rx="4.5" ry="4.5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="339" height="164" rx="6" fill="#1a1b27" stroke="#292e42"/>
+  <text x="24" y="34" fill="#70a5fd" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="15" font-weight="700">Most Used Languages</text>
+  <text x="316" y="34" text-anchor="end" fill="#565f89" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="10.5">2 Public Repos | 795 KB</text>
+  <g clip-path="url(#progress-clip)">
+    <rect x="24" y="52" width="292" height="9" fill="#292e42"/>
+    <rect x="24.00" y="52" width="241.66" height="9" fill="#178600"/>
+    <rect x="265.66" y="52" width="23.37" height="9" fill="#e34c26"/>
+    <rect x="289.03" y="52" width="21.07" height="9" fill="#f1e05a"/>
+    <rect x="310.10" y="52" width="2.95" height="9" fill="#384d54"/>
+    <rect x="313.05" y="52" width="2.95" height="9" fill="#563d7c"/>
+  </g>
+  <g transform="translate(24, 84)">
+      <circle cx="5" cy="5" r="5" fill="#178600"/>
+      <text x="16" y="9" fill="#a9b1d6" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" font-weight="600">C# 84.2%</text>
+    </g>
+  <g transform="translate(179, 84)">
+      <circle cx="5" cy="5" r="5" fill="#e34c26"/>
+      <text x="16" y="9" fill="#a9b1d6" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" font-weight="600">HTML 8.1%</text>
+    </g>
+  <g transform="translate(24, 108)">
+      <circle cx="5" cy="5" r="5" fill="#f1e05a"/>
+      <text x="16" y="9" fill="#a9b1d6" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" font-weight="600">JavaScript 7.3%</text>
+    </g>
+  <g transform="translate(179, 108)">
+      <circle cx="5" cy="5" r="5" fill="#384d54"/>
+      <text x="16" y="9" fill="#a9b1d6" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" font-weight="600">Dockerfile 0.3%</text>
+    </g>
+  <g transform="translate(24, 132)">
+      <circle cx="5" cy="5" r="5" fill="#563d7c"/>
+      <text x="16" y="9" fill="#a9b1d6" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" font-weight="600">CSS 0.1%</text>
+    </g>
+</svg>
