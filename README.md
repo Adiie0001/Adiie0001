@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=512BD4&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Aditya+Maisuriya+;Full+Stack+Developer+%7C+ASP.NET+Core+%7C+C%23;AI+Integration+Engineer;Building+Autonomous+AI+Systems;3.9%2B+Years+of+Enterprise+Experience)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=512BD4&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Aditya+Maisuriya+;Full+Stack+Developer+%7C+ASP.NET+Core+%7C+C%23;AI+Integration+Engineer;Building+Autonomous+AI+Systems;4.0%2B+Years+of+Enterprise+Experience)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Adiie0001&color=512BD4&style=flat-square&label=Profile+Views)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aditya-maisuriya-39a540202)
@@ -13,7 +13,7 @@
 
 ### About Me
 - **Full Stack Developer & ASP.Net / .Net Core Developer** — C#, MVC, Web API, Entity Framework, LINQ, MS SQL Server, REST APIs
-- <!-- EXP_START -->**3.9+ years**<!-- EXP_END --> verified professional experience (Pulse Solutions, MICM Net Solutions, Satya Solutions IT) in enterprise ERP development and AI-driven production systems
+- <!-- EXP_START -->**4.0+ years**<!-- EXP_END --> verified professional experience (Pulse Solutions, MICM Net Solutions, Satya Solutions IT) in enterprise ERP development and AI-driven production systems
 - Built a live **24/7 autonomous CRM** for a production client using Cloudflare Workers, WhatsApp API & Gemini LLM
 - Specialized in **OOP · Design Patterns · SOLID · Performance tuning · Scalability · Data Modeling**
 - Also experienced in: Angular · React.js · JavaScript · jQuery · AJAX · HTML5 · CSS3 · PWA
