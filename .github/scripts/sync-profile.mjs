@@ -161,7 +161,7 @@ async function main() {
   );
   readme = readme.replace(
     /<!-- EXP_START -->.*?<!-- EXP_END -->/,
-    `<!-- EXP_START -->**${decimalFloored}+ years**<!-- EXP_END -->`
+    `<!-- EXP_START --> <strong>${decimalFloored}+ years</strong> <!-- EXP_END -->`
   );
 
   fs.writeFileSync(readmePath, readme, 'utf8');
