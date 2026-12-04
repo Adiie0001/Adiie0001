@@ -17,7 +17,7 @@
 - Built a live **24/7 autonomous CRM** for a production client using Cloudflare Workers, WhatsApp API & Gemini LLM
 - Specialized in **OOP · Design Patterns · SOLID · Performance tuning · Scalability · Data Modeling**
 - Also experienced in: Angular · React.js · JavaScript · jQuery · AJAX · HTML5 · CSS3 · PWA
-- **Valsad, India** — Open to Remote roles | Expected: 6.5-7 LPA | Immediate joiner
+- **Valsad, India** — Open to Remote (India ₹12L+ / Global USD B2B) & EU Blue Card Visa Sponsorship | Immediate joiner
 
 ---
 
@@ -119,7 +119,7 @@
 ### Currently
 - **Targeting ASP.NET / .NET / Full Stack (C#) and AI Integration roles** — Remote only
 - Open to: .NET Developer, Full Stack Developer, ASP.NET Core Developer, AI Integration Engineer
-- Expected CTC: **6.5–7 LPA** | Notice: **Immediate**
+- Availability: **Immediate Joiner** | **Remote (India / Worldwide) & English EU Blue Card Visa Sponsorship**
 - Ask me about: **Entity Framework, Multi-tenant ERP Architecture, REST API Security, Agentic AI Workflows**
 
 ---
