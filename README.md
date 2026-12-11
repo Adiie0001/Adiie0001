@@ -17,7 +17,7 @@
 - Built a live **24/7 autonomous CRM** for a production client using Cloudflare Workers, WhatsApp API & Gemini LLM
 - Specialized in **OOP · Design Patterns · SOLID · Performance tuning · Scalability · Data Modeling**
 - Also experienced in: Angular · React.js · JavaScript · jQuery · AJAX · HTML5 · CSS3 · PWA
-- **Valsad, India** — Open to Remote (India ₹12L+ / Global USD B2B) & EU Blue Card Visa Sponsorship | Immediate joiner
+- **Valsad, India** — Open to Remote (India & Global USD B2B) & EU Blue Card Visa Sponsorship | Immediate joiner
 
 ---
 
