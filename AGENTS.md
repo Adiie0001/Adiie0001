@@ -11,4 +11,5 @@ Public GitHub profile repository for Aditya Maisuriya, featuring self-hosted lan
 ## 3. Non-Negotiable Invariants
 - Never cite external fragile stat cards that break offline/402; keep `assets/top-langs.svg` self-hosted and deterministic.
 - Never hardcode secrets or personal sensitive IDs (`this repository is Public`).
+- **Human-Engineered Craftsmanship (Zero AI-Slop):** Maintain authentic, concise senior-engineer copy, visual telemetry, and automation free of generic template clichés or inflated claims.
 - Verify JS syntax (`node --check .github/scripts/sync-profile.mjs`) before committing script updates, and sync commits across configured Git remotes.
