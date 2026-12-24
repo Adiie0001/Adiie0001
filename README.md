@@ -1,6 +1,10 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=512BD4&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Aditya+Maisuriya+;Full+Stack+Developer+%7C+ASP.NET+Core+%7C+C%23;AI+Integration+Engineer;Building+Autonomous+AI+Systems;4.0%2B+Years+of+Enterprise+Experience)](https://git.io/typing-svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Aditya+Maisuriya;.NET+Backend+%26+AI+Integration+Engineer;ASP.NET+Core+%7C+C%23+14+%7C+.NET+10;Building+Autonomous+AI+Systems;4.0%2B+Years+Hands-On+Experience" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=1D4ED8&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Aditya+Maisuriya;.NET+Backend+%26+AI+Integration+Engineer;ASP.NET+Core+%7C+C%23+14+%7C+.NET+10;Building+Autonomous+AI+Systems;4.0%2B+Years+Hands-On+Experience" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Aditya+Maisuriya;.NET+Backend+%26+AI+Integration+Engineer;ASP.NET+Core+%7C+C%23+14+%7C+.NET+10;Building+Autonomous+AI+Systems;4.0%2B+Years+Hands-On+Experience" alt="Aditya Maisuriya — .NET Backend & AI Integration Engineer" />
+</picture>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Adiie0001&color=512BD4&style=flat-square&label=Profile+Views)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aditya-maisuriya-39a540202)
