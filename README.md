@@ -17,7 +17,7 @@
 - Built a live **24/7 autonomous CRM** for a production client using Cloudflare Workers, WhatsApp API & Gemini LLM
 - Specialized in **OOP · Design Patterns · SOLID · Performance tuning · Scalability · Data Modeling**
 - Also experienced in: Angular · React.js · JavaScript · jQuery · AJAX · HTML5 · CSS3 · PWA
-- **Valsad, India** — Open to Remote (India & Global USD B2B) & EU Blue Card Visa Sponsorship | Immediate joiner
+- **Valsad, India** — Open to Remote (India & Global USD B2B) | Immediate joiner
 
 ---
 
@@ -64,7 +64,7 @@
 ![Live](https://img.shields.io/badge/Live-Production-brightgreen?style=flat-square)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-> Complete digital business ecosystem for a 25-year-old family astrology practice. Features a Gemini AI chatbot for inquiries, WhatsApp Business API integration, auto-versioned PWA, SEO optimization, and automated CI/CD with Git hooks.
+> Complete digital business ecosystem for an established family astrology practice (since 2001). Features a Gemini AI chatbot for inquiries, WhatsApp Business API integration, auto-versioned PWA, SEO optimization, and automated CI/CD with Git hooks.
 
 **Stack:** HTML · CSS · JS · PWA · Cloudflare Pages · Gemini AI · WhatsApp API
 
