@@ -16,7 +16,7 @@
 ---
 
 ### About Me
-- **Full Stack Developer & ASP.Net / .Net Core Developer** — C#, MVC, Web API, Entity Framework, LINQ, MS SQL Server, REST APIs
+- **.NET Backend & AI Integration Engineer** — C# 14, ASP.NET Core (.NET 10), EF Core, Dapper, SQL Server, REST APIs
 - <!-- EXP_START --> <strong>4.0+ years</strong> <!-- EXP_END --> verified professional experience (Pulse Net Solutions, MICM Net Solutions, Satya Solutions IT) in enterprise ERP development and AI-driven production systems
 - Built a live **24/7 autonomous CRM** for a production client using Cloudflare Workers, WhatsApp API & Gemini LLM
 - Specialized in **OOP · Design Patterns · SOLID · Performance tuning · Scalability · Data Modeling**
@@ -68,7 +68,7 @@
 ![Live](https://img.shields.io/badge/Live-Production-brightgreen?style=flat-square)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-> Complete digital business ecosystem for an established family astrology practice (since 2001). Features a Gemini AI chatbot for inquiries, WhatsApp Business API integration, auto-versioned PWA, SEO optimization, and automated CI/CD with Git hooks.
+> Complete digital business ecosystem for a live astrology practice (since 2001). Features a Gemini AI chatbot for inquiries, WhatsApp Business API integration, auto-versioned PWA, SEO optimization, and automated CI/CD with Git hooks.
 
 **Stack:** HTML · CSS · JS · PWA · Cloudflare Pages · Gemini AI · WhatsApp API
 
@@ -89,15 +89,15 @@
 
 #### Independent Contractor — Client: Satya Solutions IT, Valsad
 **Duration:** Apr 2025 - Present
-- Architected a scalable, 24/7 autonomous CRM web application using Cloudflare serverless edge workers, WhatsApp Business API & Gemini LLM - zero downtime since launch
-- Engineered Meta-Prompting frameworks for token efficiency and multi-agent decision-making in production agentic workflows
+- Architected a scalable, 24/7 autonomous CRM web application using Cloudflare serverless edge workers, WhatsApp Business API & Gemini LLM with pre-LLM guardrails and automated follow-ups
+- Designed structured prompt frameworks with strict token caps, output validation, and automated CI/CD workflows
 - Architected a Zero-Model Dynamic Schema Discovery & Metadata Engine (.NET / C# / Dapper / SQL Server) for runtime multi-tenant metadata reflection and dynamic reporting pipelines
 - Developed JSON-based REST APIs with ASP.NET Core; built CI/CD pipelines via GitHub Actions
 - Refactored ASP.NET Core projects: DTO patterns, SOLID principles, Global Exception Handling, xUnit test suites
 
 #### Software Developer @ MICM Net Solutions
 **Duration:** Sep 2023 - Mar 2025
-- Full-cycle application development on Edusprint - a multi-tenant school ERP (ASP.Net / MS SQL Server) across CBSE/ICSE schools in Gujarat, Maharashtra, and pan-India
+- Full-cycle application development on Edusprint - a multi-tenant school ERP (ASP.NET / MS SQL Server) across CBSE/ICSE schools in Gujarat, Maharashtra, and pan-India
 - Implemented AJAX-based partial page updates and JSON data exchange; ensured cross-browser compatibility across Chrome, Firefox, Edge
 - Used Visual Studio for feature development; maintained XML data exports and IIS/Apache-hosted web server deployments
 - Integrated Payment Gateway and RBAC into Fees module; debugged live production incidents using Visual Studio debugging tools
@@ -106,7 +106,7 @@
 **Duration:** Dec 2022 - Jun 2023
 - Built web application back-end controllers and data access layers using ASP.NET Core and SQL Server/MongoDB; developed REST APIs
 - Designed MS SQL Server and MongoDB schemas; wrote data-driven queries for data retrieval, reporting, and performance tuning
-- Debugging issues in staging/production using Visual Studio debugging tools and Chrome inspector; ensured cross-browser compatibility
+- Debugged issues in staging/production using Visual Studio debugging tools and Chrome inspector; ensured cross-browser compatibility
 
 ---
 
