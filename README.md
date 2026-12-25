@@ -17,7 +17,7 @@
 
 ### About Me
 - **Full Stack Developer & ASP.Net / .Net Core Developer** — C#, MVC, Web API, Entity Framework, LINQ, MS SQL Server, REST APIs
-- <!-- EXP_START --> <strong>4.0+ years</strong> <!-- EXP_END --> verified professional experience (Pulse Solutions, MICM Net Solutions, Satya Solutions IT) in enterprise ERP development and AI-driven production systems
+- <!-- EXP_START --> <strong>4.0+ years</strong> <!-- EXP_END --> verified professional experience (Pulse Net Solutions, MICM Net Solutions, Satya Solutions IT) in enterprise ERP development and AI-driven production systems
 - Built a live **24/7 autonomous CRM** for a production client using Cloudflare Workers, WhatsApp API & Gemini LLM
 - Specialized in **OOP · Design Patterns · SOLID · Performance tuning · Scalability · Data Modeling**
 - Also experienced in: Angular · React.js · JavaScript · jQuery · AJAX · HTML5 · CSS3 · PWA
@@ -92,7 +92,7 @@
 - Architected a scalable, 24/7 autonomous CRM web application using Cloudflare serverless edge workers, WhatsApp Business API & Gemini LLM - zero downtime since launch
 - Engineered Meta-Prompting frameworks for token efficiency and multi-agent decision-making in production agentic workflows
 - Architected a Zero-Model Dynamic Schema Discovery & Metadata Engine (.NET / C# / Dapper / SQL Server) for runtime multi-tenant metadata reflection and dynamic reporting pipelines
-- Developed JSON-based REST APIs and web services with ASP.NET Core (Dot Net Core); built CI/CD pipelines via GitHub Actions
+- Developed JSON-based REST APIs with ASP.NET Core; built CI/CD pipelines via GitHub Actions
 - Refactored ASP.NET Core projects: DTO patterns, SOLID principles, Global Exception Handling, xUnit test suites
 
 #### Software Developer @ MICM Net Solutions
@@ -104,7 +104,7 @@
 
 #### ASP.NET Core Developer (Intern) @ Pulse Net Solutions
 **Duration:** Dec 2022 - Jun 2023
-- Built web application back-end controllers and data access layers using ASP.Net (Dot Net Core) and Visual Studio; developed JSON-based web services and REST APIs
+- Built web application back-end controllers and data access layers using ASP.NET Core and SQL Server/MongoDB; developed REST APIs
 - Designed MS SQL Server and MongoDB schemas; wrote data-driven queries for data retrieval, reporting, and performance tuning
 - Debugging issues in staging/production using Visual Studio debugging tools and Chrome inspector; ensured cross-browser compatibility
 
@@ -113,24 +113,21 @@
 ### Education & Certifications
 - **MCA** — VNSGU, Surat (2021-2023)
 - **BCA** — CASPS, Chikhli (2018-2021)
-- **HSC (12th General)** — GSEB (2018)
-- **SSC (10th)** — GSEB (2016)
 - [x] Google Developers Launchpad – Web Development
 - [x] Ganpat University – Website Development using .NET
 
 ---
 
 ### Currently
-- **Targeting ASP.NET / .NET / Full Stack (C#) and AI Integration roles** — Remote only
-- Open to: .NET Developer, Full Stack Developer, ASP.NET Core Developer, AI Integration Engineer
-- Availability: **Immediate Joiner** | **Remote (India / Worldwide) & English EU Blue Card Visa Sponsorship**
-- Ask me about: **Entity Framework, Multi-tenant ERP Architecture, REST API Security, Agentic AI Workflows**
+- **Targeting .NET Backend, Full-Stack API & AI Integration roles** — Remote only
+- Availability: **Immediate Joiner** | **Remote (India & Global USD B2B)**
+- Ask me about: **EF Core, Multi-tenant ERP Architecture, REST API Security, Agentic AI Workflows**
 
 ---
 
 <div align="center">
 
-*"Results-driven AI Integration Engineer with a passion for clean architecture, autonomous agentic workflows, and production-grade AI solutions."*
+*"Building reliable backends, multi-tenant ERP modules, and production AI automation — zero fluff, shipped and tested."*
 
 ** [adityamaisuriya.pages.dev](https://adityamaisuriya.pages.dev) · adiiimaisuriya94@gmail.com**
 
