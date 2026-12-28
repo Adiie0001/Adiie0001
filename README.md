@@ -17,7 +17,7 @@
 
 ### About Me
 - **.NET Backend & AI Integration Engineer** — C# 14, ASP.NET Core (.NET 10), EF Core, Dapper, SQL Server, REST APIs
-- <!-- EXP_START --> <strong>4.0+ years</strong> <!-- EXP_END --> verified professional experience (Pulse Net Solutions, MICM Net Solutions, Satya Solutions IT) in enterprise ERP development and AI-driven production systems
+- <!-- EXP_START --> <strong>4.0+ years</strong> <!-- EXP_END --> professional experience (Pulse Net Solutions, MICM Net Solutions, Satya Solutions IT) in enterprise ERP development and AI-driven production systems
 - Built a live **24/7 autonomous CRM** for a production client using Cloudflare Workers, WhatsApp API & Gemini LLM
 - Specialized in **OOP · Design Patterns · SOLID · Performance tuning · Scalability · Data Modeling**
 - Also experienced in: Angular · React.js · JavaScript · jQuery · AJAX · HTML5 · CSS3 · PWA
