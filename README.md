@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Aditya+Maisuriya;.NET+Backend+%26+AI+Integration+Engineer;ASP.NET+Core+%7C+C%23+14+%7C+.NET+10;Building+Autonomous+AI+Systems;4.0%2B+Years+Hands-On+Experience" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=1D4ED8&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Aditya+Maisuriya;.NET+Backend+%26+AI+Integration+Engineer;ASP.NET+Core+%7C+C%23+14+%7C+.NET+10;Building+Autonomous+AI+Systems;4.0%2B+Years+Hands-On+Experience" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Aditya+Maisuriya;.NET+Backend+%26+AI+Integration+Engineer;ASP.NET+Core+%7C+C%23+14+%7C+.NET+10;Building+Autonomous+AI+Systems;4.0%2B+Years+Hands-On+Experience" alt="Aditya Maisuriya — .NET Backend & AI Integration Engineer" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Aditya+Maisuriya;.NET+Backend+%26+AI+Integration+Engineer;ASP.NET+Core+%7C+C%23+14+%7C+.NET+10;Building+Autonomous+AI+Systems;2%2B+Years+of+Professional+Experience" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=1D4ED8&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Aditya+Maisuriya;.NET+Backend+%26+AI+Integration+Engineer;ASP.NET+Core+%7C+C%23+14+%7C+.NET+10;Building+Autonomous+AI+Systems;2%2B+Years+of+Professional+Experience" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Aditya+Maisuriya;.NET+Backend+%26+AI+Integration+Engineer;ASP.NET+Core+%7C+C%23+14+%7C+.NET+10;Building+Autonomous+AI+Systems;2%2B+Years+of+Professional+Experience" alt="Aditya Maisuriya — .NET Backend & AI Integration Engineer" />
 </picture>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Adiie0001&color=512BD4&style=flat-square&label=Profile+Views)
@@ -17,7 +17,7 @@
 
 ### About Me
 - **.NET Backend & AI Integration Engineer** — C# 14, ASP.NET Core (.NET 10), EF Core, Dapper, SQL Server, REST APIs
-- <!-- EXP_START --> <strong>4.0+ years</strong> <!-- EXP_END --> professional experience (Pulse Net Solutions, MICM Net Solutions, Satya Solutions IT) in enterprise ERP development and AI-driven production systems
+- <!-- EXP_START --> <strong>2+ years</strong> <!-- EXP_END --> of professional experience in .NET and ERP development (Pulse Net Solutions, MICM Net Solutions), plus independent AI and cloud projects.
 - Built a live **24/7 autonomous CRM** for a production client using Cloudflare Workers, WhatsApp API & Gemini LLM
 - Specialized in **OOP · Design Patterns · SOLID · Performance tuning · Scalability · Data Modeling**
 - Also experienced in: Angular · React.js · JavaScript · jQuery · AJAX · HTML5 · CSS3 · PWA

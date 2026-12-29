@@ -8,7 +8,16 @@ const readmePath = path.join(repoRoot, 'README.md');
 const svgOutPath = path.join(repoRoot, 'assets', 'top-langs.svg');
 
 const USERNAME = 'Adiie0001';
-const START_DATE = '2022-12-01T00:00:00Z';
+const RESUME_URL = 'https://adityamaisuriya.pages.dev/resume.html';
+const DEFAULT_EMPLOYED_INTERVALS = [
+  ['2022-12', '2023-06'], // Pulse Net Solutions (6-month internship certificate)
+  ['2023-09', '2025-03'], // MICM Net Solutions (19 mos FT)
+];
+const MONTH_MAP = {
+  jan: 0, january: 0, feb: 1, february: 1, mar: 2, march: 2, apr: 3, april: 3,
+  may: 4, jun: 5, june: 5, jul: 6, july: 6, aug: 7, august: 7,
+  sep: 8, sept: 8, september: 8, oct: 9, october: 9, nov: 10, november: 10, dec: 11, december: 11,
+};
 
 const LANG_COLORS = {
   'C#': '#178600',
@@ -22,18 +31,82 @@ const LANG_COLORS = {
   'Shell': '#89e051',
 };
 
-function computeDynamicExperience(startDateStr = START_DATE, asOfDate = new Date()) {
-  const start = new Date(startDateStr);
-  const now = new Date(asOfDate);
-  let totalMonths =
-    (now.getUTCFullYear() - start.getUTCFullYear()) * 12 +
-    (now.getUTCMonth() - start.getUTCMonth());
-  if (now.getUTCDate() < start.getUTCDate()) totalMonths -= 1;
-  totalMonths = Math.max(0, totalMonths);
+function parseDurationInterval(durationText = '', asOfDate = new Date()) {
+  const clean = String(durationText || '').replace(/&ndash;|&mdash;|[–—]/gi, '-').replace(/<[^>]+>/g, ' ').trim();
+  const parts = clean.split(/\s*-\s*/);
+  if (parts.length < 2) return null;
+  const parsePart = (p, isEnd) => {
+    const t = p.trim().toLowerCase();
+    if (isEnd && /^(present|current|now|till\s*date)$/i.test(t)) {
+      return [asOfDate.getUTCFullYear(), asOfDate.getUTCMonth()];
+    }
+    const m = t.match(/([a-z]{3,9})\s+(20\d{2})/i);
+    if (!m) return null;
+    const mIdx = MONTH_MAP[m[1].toLowerCase()];
+    return mIdx === undefined ? null : [parseInt(m[2], 10), mIdx];
+  };
+  const start = parsePart(parts[0], false);
+  const end = parsePart(parts[1], true);
+  if (!start || !end) return null;
+  return [start, end];
+}
+
+export function parseEmployedIntervalsFromResumeHtml(html = '', asOfDate = new Date()) {
+  const raw = String(html || '');
+  const expSection = (raw.match(/Work Experience<\/h2>([\s\S]*?)<\/section>/i) || [])[1] || raw;
+  const intervals = [];
+  for (const m of expSection.matchAll(/<div class="job-item">([\s\S]*?)<\/ul>/gi)) {
+    const block = m[1];
+    const compText = ((block.match(/<div class="company">([\s\S]*?)<\/div>/i) || [])[1] || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+    const durText = ((block.match(/<div class="duration">([\s\S]*?)<\/div>/i) || [])[1] || '').trim();
+    if (/\b(independent\s+contractor|freelance|self-?employed)\b/i.test(compText)) continue;
+    const iv = parseDurationInterval(durText, asOfDate);
+    if (iv) intervals.push(iv);
+  }
+  return intervals;
+}
+
+export function computeDynamicExperience(intervals = DEFAULT_EMPLOYED_INTERVALS, asOfDate = new Date()) {
+  const monthSet = new Set();
+  for (const entry of intervals) {
+    let sYm, eYm;
+    if (typeof entry[0] === 'string') {
+      const [sy, sm] = entry[0].split('-').map(Number);
+      const [ey, em] = (entry[1] === 'present'
+        ? [asOfDate.getUTCFullYear(), asOfDate.getUTCMonth() + 1]
+        : entry[1].split('-').map(Number));
+      sYm = [sy, sm - 1];
+      eYm = [ey, em - 1];
+    } else {
+      sYm = entry[0];
+      eYm = entry[1];
+    }
+    if (!sYm || !eYm) continue;
+    let [y, m] = sYm;
+    const endNum = eYm[0] * 12 + eYm[1];
+    while (y * 12 + m <= endNum) {
+      monthSet.add(`${y}-${m}`);
+      m += 1;
+      if (m > 11) { m = 0; y += 1; }
+    }
+  }
+  const totalMonths = monthSet.size;
   const yearsInt = Math.floor(totalMonths / 12);
   const remainingMonths = totalMonths % 12;
   const decimalFloored = (Math.floor((totalMonths / 12) * 10) / 10).toFixed(1);
   return { totalMonths, yearsInt, remainingMonths, decimalFloored };
+}
+
+async function fetchEmployedIntervals() {
+  try {
+    const res = await fetch(RESUME_URL, { headers: { 'User-Agent': 'Adiie0001-Profile-Sync' } });
+    if (res.ok) {
+      const html = await res.text();
+      const parsed = parseEmployedIntervalsFromResumeHtml(html);
+      if (parsed.length > 0) return { intervals: parsed, source: 'live-resume' };
+    }
+  } catch { /* offline fallback below */ }
+  return { intervals: DEFAULT_EMPLOYED_INTERVALS, source: 'fallback-intervals' };
 }
 
 function escapeXml(str) {
@@ -147,7 +220,8 @@ function renderTopLangsSvg({ langs, repoCount, totalKB }) {
 }
 
 async function main() {
-  const { decimalFloored } = computeDynamicExperience();
+  const { intervals, source } = await fetchEmployedIntervals();
+  const { yearsInt } = computeDynamicExperience(intervals);
   const stats = await aggregatePublicLanguages();
   const svg = renderTopLangsSvg(stats);
 
@@ -156,19 +230,21 @@ async function main() {
 
   let readme = fs.readFileSync(readmePath, 'utf8');
   readme = readme.replace(
-    /(Building\+Autonomous\+AI\+Systems;)[0-9.]+%2B(\+Years\+of\+Enterprise\+Experience)/,
-    `$1${decimalFloored}%2B$2`
+    /(Building\+Autonomous\+AI\+Systems;)[0-9.]+(?:%2B|\+)?(?:\+Years\+of\+Enterprise\+Experience|\+Years\+Hands-On\+Experience|\+Years\+of\+Professional\+Experience|\+Yrs\+Employed(?:\+%2B\+Live\+Projects)?)/g,
+    `$1${yearsInt}%2B+Years+of+Professional+Experience`
   );
   readme = readme.replace(
     /<!-- EXP_START -->.*?<!-- EXP_END -->/,
-    `<!-- EXP_START --> <strong>${decimalFloored}+ years</strong> <!-- EXP_END -->`
+    `<!-- EXP_START --> <strong>${yearsInt}+ years</strong> <!-- EXP_END -->`
   );
 
   fs.writeFileSync(readmePath, readme, 'utf8');
-  console.log(`✅ Profile synced: YOE=${decimalFloored}+ | Repos=${stats.repoCount} | TopLang=${stats.langs[0]?.name} (${stats.langs[0]?.pct.toFixed(1)}%)`);
+  console.log(`✅ Profile synced: YOE=${yearsInt}+ years (${source}) | Repos=${stats.repoCount} | TopLang=${stats.langs[0]?.name} (${stats.langs[0]?.pct.toFixed(1)}%)`);
 }
 
-main().catch((err) => {
-  console.error('❌ Profile sync failed:', err);
-  process.exit(1);
-});
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch((err) => {
+    console.error('❌ Profile sync failed:', err);
+    process.exit(1);
+  });
+}
