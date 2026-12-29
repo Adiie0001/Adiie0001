@@ -17,8 +17,8 @@
 
 ### About Me
 - **.NET Backend & AI Integration Engineer** — C# 14, ASP.NET Core (.NET 10), EF Core, Dapper, SQL Server, REST APIs
-- <!-- EXP_START --> <strong>2+ years</strong> <!-- EXP_END --> of professional experience in .NET and ERP development (Pulse Net Solutions, MICM Net Solutions), plus independent AI and cloud projects.
-- Built a live **24/7 autonomous CRM** for a production client using Cloudflare Workers, WhatsApp API & Gemini LLM
+- <!-- EXP_START --> <strong>2+ years</strong> <!-- EXP_END --> of professional experience in .NET and ERP development (Pulse Solutions, MICM Net Solutions), plus independent AI and cloud projects.
+- Built a live **web app, booking portal & inquiry workflow** using Cloudflare Pages/Workers, D1, Gemini API & Telegram Bot alerts
 - Specialized in **OOP · Design Patterns · SOLID · Performance tuning · Scalability · Data Modeling**
 - Also experienced in: Angular · React.js · JavaScript · jQuery · AJAX · HTML5 · CSS3 · PWA
 - **Valsad, India** — Open to Remote (India & Global USD B2B) | Immediate joiner
@@ -68,9 +68,9 @@
 ![Live](https://img.shields.io/badge/Live-Production-brightgreen?style=flat-square)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-> Complete digital business ecosystem for a live astrology practice (since 2001). Features a Gemini AI chatbot for inquiries, WhatsApp Business API integration, auto-versioned PWA, SEO optimization, and automated CI/CD with Git hooks.
+> Complete digital business portal for a live astrology practice (since 2001). Features a Gemini AI web chatbot for inquiries, D1-backed booking, Telegram Bot alerts, auto-versioned PWA, SEO optimization, and automated CI/CD with Git hooks.
 
-**Stack:** HTML · CSS · JS · PWA · Cloudflare Pages · Gemini AI · WhatsApp API
+**Stack:** HTML · CSS · JS · PWA · Cloudflare Pages / D1 · Gemini API · Telegram Bot
 
 ---
 
@@ -87,24 +87,24 @@
 
 ### Professional Experience
 
-#### Independent Contractor — Client: Satya Solutions IT, Valsad
+#### Self-employed (independent projects), Valsad
 **Duration:** Apr 2025 - Present
-- Architected a scalable, 24/7 autonomous CRM web application using Cloudflare serverless edge workers, WhatsApp Business API & Gemini LLM with pre-LLM guardrails and automated follow-ups
+- Built and deployed a live web app and inquiry workflow on Cloudflare Pages/Workers, D1, Gemini API, and Telegram Bot alerts with pre-LLM guardrails and daily AI-drafted follow-up suggestions
 - Designed structured prompt frameworks with strict token caps, output validation, and automated CI/CD workflows
 - Architected a Zero-Model Dynamic Schema Discovery & Metadata Engine (.NET / C# / Dapper / SQL Server) for runtime multi-tenant metadata reflection and dynamic reporting pipelines
 - Developed JSON-based REST APIs with ASP.NET Core; built CI/CD pipelines via GitHub Actions
 - Refactored ASP.NET Core projects: DTO patterns, SOLID principles, Global Exception Handling, xUnit test suites
 
-#### Software Developer @ MICM Net Solutions
+#### Junior Software Developer @ MICM Net Solutions
 **Duration:** Sep 2023 - Mar 2025
 - Full-cycle application development on Edusprint - a multi-tenant school ERP (ASP.NET / MS SQL Server) across CBSE/ICSE schools in Gujarat, Maharashtra, and pan-India
-- Implemented AJAX-based partial page updates and JSON data exchange; ensured cross-browser compatibility across Chrome, Firefox, Edge
+- Implemented Angular and AJAX-based partial page updates with JSON data exchange and SQL Server updates; ensured cross-browser compatibility across Chrome, Firefox, Edge
 - Used Visual Studio for feature development; maintained XML data exports and IIS/Apache-hosted web server deployments
 - Integrated Payment Gateway and RBAC into Fees module; debugged live production incidents using Visual Studio debugging tools
 
-#### ASP.NET Core Developer (Intern) @ Pulse Net Solutions
+#### ASP.NET Core Developer (Intern) @ Pulse Solutions
 **Duration:** Dec 2022 - Jun 2023
-- Built web application back-end controllers and data access layers using ASP.NET Core and SQL Server/MongoDB; developed REST APIs
+- Built web application back-end controllers, Angular UI views, and data access layers using ASP.NET Core and SQL Server/MongoDB (deployed on Azure); developed REST APIs
 - Designed MS SQL Server and MongoDB schemas; wrote data-driven queries for data retrieval, reporting, and performance tuning
 - Debugged issues in staging/production using Visual Studio debugging tools and Chrome inspector; ensured cross-browser compatibility
 

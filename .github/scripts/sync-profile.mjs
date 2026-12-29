@@ -10,7 +10,7 @@ const svgOutPath = path.join(repoRoot, 'assets', 'top-langs.svg');
 const USERNAME = 'Adiie0001';
 const RESUME_URL = 'https://adityamaisuriya.pages.dev/resume.html';
 const DEFAULT_EMPLOYED_INTERVALS = [
-  ['2022-12', '2023-06'], // Pulse Net Solutions (6-month internship certificate)
+  ['2022-12', '2023-06'], // Pulse Solutions (6-month internship certificate)
   ['2023-09', '2025-03'], // MICM Net Solutions (19 mos FT)
 ];
 const MONTH_MAP = {
