@@ -16,7 +16,7 @@
 ---
 
 ### About Me
-- **.NET Backend & AI Integration Engineer** — C# 14, ASP.NET Core (.NET 10), EF Core, Dapper, SQL Server, REST APIs
+- **.NET Backend & AI Integration Engineer** — C# 14, ASP.NET Core (.NET 10), EF Core, SQL Server, REST APIs
 - <!-- EXP_START --> <strong>2+ years</strong> <!-- EXP_END --> of professional experience in .NET and ERP development (Pulse Solutions, MICM Net Solutions), plus independent AI and cloud projects.
 - Built a live **web app, booking portal & inquiry workflow** using Cloudflare Pages/Workers, D1, Gemini API & Telegram Bot alerts
 - Specialized in **OOP · Design Patterns · SOLID · Performance tuning · Scalability · Data Modeling**
@@ -91,7 +91,7 @@
 **Duration:** Apr 2025 - Present
 - Built and deployed a live web app and inquiry workflow on Cloudflare Pages/Workers, D1, Gemini API, and Telegram Bot alerts with pre-LLM guardrails and daily AI-drafted follow-up suggestions
 - Designed structured prompt frameworks with strict token caps, output validation, and automated CI/CD workflows
-- Architected a Zero-Model Dynamic Schema Discovery & Metadata Engine (.NET / C# / Dapper / SQL Server) for runtime multi-tenant metadata reflection and dynamic reporting pipelines
+- Built a runtime schema discovery API (C#, ASP.NET Core .NET 10, SQLite) that reads tables, views, columns, keys and indexes from the database catalog, without compile-time entity models.
 - Developed JSON-based REST APIs with ASP.NET Core; built CI/CD pipelines via GitHub Actions
 - Refactored ASP.NET Core projects: DTO patterns, SOLID principles, Global Exception Handling, xUnit test suites
 
